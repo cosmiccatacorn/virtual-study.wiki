@@ -1,6 +1,10 @@
 # Welcome to the virtual-study wiki!
 
+<img width="1536" height="1024" alt="Estudio Virtual Interactivo" src="https://github.com/user-attachments/assets/d36dd9f1-fe1f-4b07-acb3-8b52c192cf3c" />
+
 Desarrollado por:
+
+
 Vanessa González, Sebastián González, Mariana Catalina Sandoval
 
 
