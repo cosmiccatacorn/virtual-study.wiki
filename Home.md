@@ -6,6 +6,7 @@ Desarrollado por:
 
 
 Vanessa González, Sebastián González, Mariana Catalina Sandoval
+IDs: 350977, 342821, 196099
 Ingeniería Informática
 
 
@@ -18,7 +19,7 @@ Msc. Ing. Cesar Augusto Vega
 ---
 
 ## 🎯 El Problema
-problema en detallezzz
+El proyecto busca transformar la educación en una experiencia más atractiva, inmersiva y divertida. Así, los niños no solo aprenderán de forma más efectiva, sino que también desarrollarán motivación por el estudio, ya que la realidad virtual convierte el aprendizaje en un juego interactivo.
 
 ---
 
@@ -40,7 +41,11 @@ Tiempo
 Hardware
 
 -**Motivación:**
-profunda curiosidad por la Realidad Virtual; importancia de la educación; transformar la edu para fomentar la curiosidad 
+
+
+- Profunda curiosidad por la Realidad Virtual
+- Importancia de la educación
+- Transformar la educación para fomentar la curiosidad 
 ---
 
 ## 🛠️ Alcance del Primer Corte
@@ -57,13 +62,13 @@ profunda curiosidad por la Realidad Virtual; importancia de la educación; trans
 <img width="778" height="301" alt="image" src="https://github.com/user-attachments/assets/a8a64bf4-7be5-4729-b8f0-c64b86bf23d6" />
   
 - **Tablas Hash:** autenticación y datos de usuarios.
-<img width="1168" height="662" alt="image" src="https://github.com/user-attachments/assets/79fa3e70-2199-4d34-ae1f-e5ed7ca16ad0" />
+<img width="550" height="330" alt="image" src="https://github.com/user-attachments/assets/79fa3e70-2199-4d34-ae1f-e5ed7ca16ad0" />
   
 - **Grafos:** prerrequisitos y rutas de aprendizaje.
 <img width="268" height="154" alt="image" src="https://github.com/user-attachments/assets/4c3223e5-c9ff-4cdb-96c1-f93ecd38eb34" />
   
 - **Pilas:** historial de navegación (cursos/lecciones accedidas previamente).  
-<img width="1200" height="630" alt="image" src="https://github.com/user-attachments/assets/c47f7949-77b5-46e1-9261-146503db19a2" />
+<img width="600" height="315" alt="image" src="https://github.com/user-attachments/assets/c47f7949-77b5-46e1-9261-146503db19a2" />
 
 - **Colas:** gesstión denotificaciones.
 <img width="405" height="265" alt="image" src="https://github.com/user-attachments/assets/a97f6e8e-3171-4b1b-842d-712ffb10546c" />
@@ -76,7 +81,7 @@ profunda curiosidad por la Realidad Virtual; importancia de la educación; trans
 <img width="400" height="375" alt="image" src="https://github.com/user-attachments/assets/f6acd009-0c66-4eb4-ba89-1c3c598fca96" />
 
   - Cifrado modular para almacenar contraseñas de manera segura.
-<img width="1200" height="506" alt="image" src="https://github.com/user-attachments/assets/f92c2c25-bf84-480a-b73c-8323262ab0ab" />
+<img width="600" height="252" alt="image" src="https://github.com/user-attachments/assets/f92c2c25-bf84-480a-b73c-8323262ab0ab" />
 
 
 ---
@@ -84,20 +89,21 @@ profunda curiosidad por la Realidad Virtual; importancia de la educación; trans
 ## Pseudogódigo GCL
 
 ```gcl
+
 # Estructuras de datos
 
 const db := base_de_datos_externa
-const N, M : int
+const N, M, MAX_CURSOS, MAX_LECCIONES, MAX_NOTIF : int
 
 # Tabla Hash para usuarios
 var Users: array [0,N) of (username:int, password:int)
 
-# Grafo global de prerrequisitos (dirigido)
+# Grafo de prerrequisitos 
 const grafo_prerreq: array [0,M) of (origen:int, destino:int)
 
 # Listas: cursos y lecciones de cada usuario
-var cursos: list of int
-var lecciones: list of string
+var cursos: array [0, MAX_CURSOS) of int
+var lecciones: array [0, MAX_LECCIONES) of int
 
 # Pila: historial de navegación
 var historial: stack of string
@@ -125,7 +131,7 @@ proc crear_cuenta(user:int, pswrd:int)
     Users[i].username := user
     Users[i].password := cifrar(pswrd)
     print("Cuenta creada con éxito")
-  [] Users[i].username = user ->
+  [] Users[i].username != 0 ->
     print("El usuario ya existe, intenta otro")
     var nuevoUser, nuevoPsw:int
     nuevoUser := leer_input()
@@ -142,10 +148,11 @@ fun logIn(user:int, pswrd:int): auth:bool
   fi
 
 # Gestión de cursos
-# Búsqueda de cursos - uso de prefijos
-fun buscar_contenido(prefijo:string, contenidos:list of string): resultados:list of string
+# Búsqueda de cursos - uso de prefijos (créditos aeva)
+fun buscar_contenido(prefijo:string, contenidos:list of string):
+  resultados:list of string
   var r:list of string
-  for c in contenidos do
+  do c in contenidos
     if c[0:|prefijo|] = prefijo -> r.append(c) fi
   od
   return r
@@ -210,7 +217,7 @@ proc seleccionar_leccion(usuario:int, curso:int)
 
 
 
-# BFS en grafo para recomendaciones
+# BFS en grafo para recomendaciones - crédito aeva
 fun BFS(grafo:array [0,M), cursos:list of int, limite:int): recs:list of int
   var visitado: array [0,M) of bool
   var q: queue of int
@@ -304,12 +311,3 @@ Nota: Se establece O(n) en caso de colisiones (más de un valor con el mismo has
 * Pilas y colas (i.e.: Notificaciones e historial): O(1)
 * Listas: Acceso por índice O(1); Matricular curso O(1) -va al final; Eliminar curso O(n) -busca linealmente y elimina
 * Búsqueda por prefijos: O(n*m) (donde n es el largo de la lista donde se busca y m el largo del prefijo)
----
-
-## Roles
-
-|Persona|Rol|Descripción de tareas|
-|-|-|-|
-|Vanessa González|por definir| por definir|
-|Sebastián González| por definir| por definir|
-|Mariana Sandoval| por definir| documentación y algo más|
