@@ -13,16 +13,20 @@ Ingeniería Informática
 Estructuras de Datos y Algoritmos - Primer corte
 
 Msc. Ing. Cesar Augusto Vega
-
+---
+[Presentación en canva](https://www.canva.com/design/DAGwLHONQ4I/ueIzmgl0OWPOK7vYzcZThQ/edit?utm_content=DAGwLHONQ4I&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 ---
 
 ## 🎯 El Problema
-El proyecto busca transformar la educación en una experiencia más atractiva, inmersiva y divertida. Así, los niños no solo aprenderán de forma más efectiva, sino que también desarrollarán motivación por el estudio, ya que la realidad virtual convierte el aprendizaje en un juego interactivo.
+
+Los niños de ahora no aprenden igual, pues se enfrentan a un mundo donde las pantallas compiten por su atención. Ahora que su curiosidad y capacidad cognitiva van en picada, es necesario hacer **algo radical**.
+
+El proyecto busca **transformar la educación en una experiencia más atractiva, inmersiva y divertida**. Así, los niños no solo aprenderán de forma más efectiva, sino que también desarrollarán motivación por el estudio, ya que la realidad virtual convierte el aprendizaje en un juego interactivo.
 
 ---
 
 ## 📖 Descripción del Proyecto
-- **Problema:** Los niños y jóvenes están perdiendo su curiosidad innata y sus capacidades de razonamiento.  
+- **Problema:** Los niños y jóvenes están perdiendo su curiosidad innata y sus capacidades cognitivas.  
 - **Solución:** VirtualStudy: La Plataforma educativa inmersiva estilo Khan Academy, implementada en Realidad Virtual.  
 - **Objetivos:**  
   - **General:** Desarrollar una plataforma inmersiva de educación en RV.  
@@ -32,13 +36,14 @@ El proyecto busca transformar la educación en una experiencia más atractiva, i
     - Gestionar navegación con pilas y notificaciones con colas.  
     - Diseñar un algoritmo de recomendación de cursos usando BFS/DFS.  
 
--**Limitaciones:**
+- **Limitaciones:**
 
-Desarrollo del software RV
-Tiempo
-Hardware
+- Limite de tiempo 
+- Requerimiento de dispositivos de RV
+- Conexión de internet estable
+- Eficiencia de los algoritmos
 
--**Motivación:**
+- **Motivación:**
 
 
 - Profunda curiosidad por la Realidad Virtual
@@ -298,6 +303,8 @@ start
 end
 
 ```
+
+*Nota: se ha usado GCL extendido a sugerencia de aeva, para facilitar el paso de pseudocódigo a Python*
 ---
 ## Análisis algorítmico
 #### Big O:
