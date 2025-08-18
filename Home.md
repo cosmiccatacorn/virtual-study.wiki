@@ -34,6 +34,7 @@ problema en detallezzz
     - Diseñar un algoritmo de recomendación de cursos usando BFS/DFS.  
 
 -**Limitaciones:**
+
 Desarrollo del software RV
 Tiempo
 Hardware
@@ -47,27 +48,36 @@ profunda curiosidad por la Realidad Virtual; importancia de la educación; trans
   - Pseudocódigo y análisis algorítmico  
 - **Próximos cortes:**  
   - Implementación funcional en Python
-  - Demo
-
----
-
-## 🏗️ Arquitectura del Sistema
-- **Front-end (RV):** Unity/Unreal + librerías VR.  
-- **Back-end:** Python/Java para algoritmos, API REST.  
-- **Base de datos:** MySQL o Firebase.  
+  - Demo en vivo!
 
 ---
 
 ## 📂 Uso de Estructuras de Datos y Algoritmos
-- **Listas:** almacenamiento de cursos y lecciones.  
-- **Tablas Hash:** autenticación y datos de usuarios.  
-- **Grafos:** prerrequisitos y rutas de aprendizaje.  
+- **Listas:** almacenamiento de cursos y lecciones.
+<img width="778" height="301" alt="image" src="https://github.com/user-attachments/assets/a8a64bf4-7be5-4729-b8f0-c64b86bf23d6" />
+  
+- **Tablas Hash:** autenticación y datos de usuarios.
+<img width="1168" height="662" alt="image" src="https://github.com/user-attachments/assets/79fa3e70-2199-4d34-ae1f-e5ed7ca16ad0" />
+  
+- **Grafos:** prerrequisitos y rutas de aprendizaje.
+<img width="268" height="154" alt="image" src="https://github.com/user-attachments/assets/4c3223e5-c9ff-4cdb-96c1-f93ecd38eb34" />
+  
 - **Pilas:** historial de navegación (cursos/lecciones accedidas previamente).  
-- **Colas:** notificaciones.  
+<img width="1200" height="630" alt="image" src="https://github.com/user-attachments/assets/c47f7949-77b5-46e1-9261-146503db19a2" />
+
+- **Colas:** gesstión denotificaciones.
+<img width="405" height="265" alt="image" src="https://github.com/user-attachments/assets/a97f6e8e-3171-4b1b-842d-712ffb10546c" />
+  
 - **Algoritmos:**  
-  - BFS para explorar recomendaciones cursos.  
+  - BFS para explorar recomendaciones cursos.
+<img width="640" height="333" alt="image" src="https://github.com/user-attachments/assets/5ed0beb2-ac5b-4d54-8d46-a2b80a5fb7f5" />
+
   - Búsqueda con prefijos para buscar contenidos específicos.
-  - Cifrado para almacenar contraseñas de manera segura.
+<img width="400" height="375" alt="image" src="https://github.com/user-attachments/assets/f6acd009-0c66-4eb4-ba89-1c3c598fca96" />
+
+  - Cifrado modular para almacenar contraseñas de manera segura.
+<img width="1200" height="506" alt="image" src="https://github.com/user-attachments/assets/f92c2c25-bf84-480a-b73c-8323262ab0ab" />
+
 
 ---
 
