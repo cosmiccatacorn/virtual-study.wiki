@@ -15,8 +15,6 @@ Estructuras de Datos y Algoritmos - Primer corte
 Msc. Ing. Cesar Augusto Vega
 
 ---
-## El contenido a continuación es una plantilla generada con IA para referencia, ya ha sido modificada acorde a las necesidades del proyecto
----
 
 ## 🎯 El Problema
 El proyecto busca transformar la educación en una experiencia más atractiva, inmersiva y divertida. Así, los niños no solo aprenderán de forma más efectiva, sino que también desarrollarán motivación por el estudio, ya que la realidad virtual convierte el aprendizaje en un juego interactivo.
