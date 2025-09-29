@@ -1,4 +1,6 @@
 ## 1. Contexto: ¿Qué es su algoritmo?
+<img width="423" height="407" alt="image" src="https://github.com/user-attachments/assets/6ca01dac-4af4-42f7-9f74-091eac467a36" />
+
 • Nombre del algoritmo.
 • Explicación teórica breve.
 • Complejidad temporal y espacial.
