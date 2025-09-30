@@ -26,6 +26,4 @@ De esta manera, el estudiante no pierde tiempo buscando entre múltiples recurso
 * ¿Por que k-NN? Es sencillo de implementar y entender. Funciona bien en problemas de recomendación cuando hay información de usuarios con gustos/elecciones previas. Se adapta al crecimiento del sistema, ya que mientras más estudiantes participen, mejores y más precisas serán las recomendaciones.
 
 ## 4. Aplicación práctica del algoritmo – POC (Proof of Concept)
-• Implementación pequeña en Python o pseudocódigo GCL.
-• Caso de prueba con entrada y salida.
-• Análisis de complejidad en el caso particular
+[• Implementación pequeña en Python o pseudocódigo GCL.](https://colab.research.google.com/drive/1-OzWXv3vXqBkwR2L87iL41GG9Y-EWk05?usp=sharing)
