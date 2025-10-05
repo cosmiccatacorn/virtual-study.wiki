@@ -1,9 +1,33 @@
 ## 1. Contexto: ¿Qué es su algoritmo?
 <img width="423" height="407" alt="image" src="https://github.com/user-attachments/assets/6ca01dac-4af4-42f7-9f74-091eac467a36" />
 
-• Nombre del algoritmo.
-• Explicación teórica breve.
-• Complejidad temporal y espacial.
+k-Nearest Neighbors (k-NN) / k vecinos más cercanos
+En lugar de “aprender” reglas como otros modelos, k-NN simplemente guarda todos los datos.
+Cuando llega un nuevo dato, el algoritmo mira quiénes son sus vecinos más cercanos (los más parecidos) y decide la respuesta según ellos, ante una consulta 𝑥, busca los k ejemplos más cercanos según una métrica.
+k-NN no crea un modelo, solo compara y elige por similitud.
+
+#### Complejidad Temporal
+
+Fase de entrenamiento:
+KNN no tiene una fase de entrenamiento real, ya que se trata de un algoritmo perezoso (lazy learner). Solo guarda los datos.
+
+Complejidad: 𝑶(1)
+
+Fase de predicción:
+Para clasificar un nuevo punto, se calcula la distancia a todos los puntos del conjunto de entrenamiento.
+
+Complejidad por predicción: 𝑶(𝑛 × 𝑑)
+donde:
+
+𝑛: número de instancias en el conjunto de entrenamiento.
+
+𝑑: dimensión de los datos (número de características).
+
+Si se ordenan las distancias para obtener los k vecinos más cercanos:
+
+Con ordenamiento: 𝑶(𝑛 log 𝑛)
+
+Con estructura de prioridad: 𝑶(𝑛)
 
 ## 2. ¿Qué hago con este algoritmo y dónde se clasifica?
 
